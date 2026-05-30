@@ -1,0 +1,50 @@
+# Private/course-only files
+*Feedback*.pdf
+Feedback*.pdf
+*brief*.docx
+*Brief*.docx
+CHS2406_*
+Coursework*_template*.ipynb
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Model artifacts and checkpoints
+*.keras
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+checkpoints/
+models/
+
+# Generated artifacts and compressed data
+/hotel_bookings.csv
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+outputs/
+output/
+artifacts/
+figures/generated/
+reports/generated/
